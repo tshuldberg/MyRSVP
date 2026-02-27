@@ -18,6 +18,26 @@ MyRSVP is a standalone RSVP and event coordination app aligned with the `@mylife
 - Web actions: `apps/web/app/rsvp/actions.ts`
 - Web DB adapter: `apps/web/lib/db.ts`
 
+## File Ownership Zones (Parallel Agent Work)
+
+| Zone | Owner | Files |
+|------|-------|-------|
+| Root configs | lead | `package.json`, `turbo.json`, `pnpm-workspace.yaml` |
+| Mobile App | mobile-dev | `apps/mobile/**` |
+| Web App | web-dev | `apps/web/**` |
+| Tests | tester | `**/*.test.ts`, `**/*.test.tsx` |
+| Docs | docs-dev | `CLAUDE.md`, `AGENTS.md` |
+
+## Agent Teams Strategy
+
+When 2+ plans target this project with overlapping scope, use an Agent Team instead of parallel subagents. Custom agent definitions from `/Users/trey/Desktop/Apps/.claude/agents/` and `/Users/trey/Desktop/Apps/MyLife/.claude/agents/`:
+- `plan-executor` -- Execute plan phases with testing and verification
+- `test-writer` -- Write tests without modifying source code
+- `docs-agent` -- Update documentation
+- `reviewer` -- Read-only code review (uses Sonnet)
+
+Agents working in different File Ownership Zones can run in parallel without conflicts. Agents sharing a zone must coordinate via the team task list.
+
 ## Parity
 
 This standalone app mirrors the MyLife hub RSVP module behavior and surface areas.
