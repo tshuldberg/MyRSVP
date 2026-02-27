@@ -35,8 +35,8 @@ import {
   type RsvpResponse,
   votePollOption,
   checkInRsvp,
-} from '@mylife/rsvp';
-import { Card, Text, colors, spacing } from '@mylife/ui';
+} from '../../../../../modules/rsvp/src';
+import { Card, Text, colors, spacing } from '../../../../../packages/ui/src';
 import { useDatabase } from '../../components/DatabaseProvider';
 import { uuid } from '../../lib/uuid';
 

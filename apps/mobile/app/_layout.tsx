@@ -1,7 +1,7 @@
 import React from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { colors } from '@mylife/ui';
+import { colors } from '../../../../../packages/ui/src';
 import { DatabaseProvider } from '../components/DatabaseProvider';
 
 export default function RootLayout() {

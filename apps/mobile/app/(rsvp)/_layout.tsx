@@ -1,6 +1,6 @@
 import React from 'react';
 import { Stack } from 'expo-router';
-import { colors } from '@mylife/ui';
+import { colors } from '../../../../../packages/ui/src';
 
 export default function RsvpLayout() {
   return (

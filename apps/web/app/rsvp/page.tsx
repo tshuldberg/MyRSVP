@@ -733,7 +733,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontSize: '0.88rem',
   },
   btnPrimary: {
-    background: 'var(--accent-rsvp)',
+    background: 'var(--accent-rsvp, #FB7185)',
     border: 'none',
     borderRadius: 'var(--radius-sm)',
     color: '#111',
@@ -768,7 +768,7 @@ const styles: Record<string, React.CSSProperties> = {
     alignItems: 'center',
     gap: '0.6rem',
     background: 'var(--surface-elevated)',
-    border: '1px solid var(--accent-rsvp)',
+    border: '1px solid var(--accent-rsvp, #FB7185)',
     borderRadius: 'var(--radius-md)',
     padding: '0.65rem 0.8rem',
     cursor: 'pointer',
@@ -809,7 +809,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontSize: '0.73rem',
   },
   metricValue: {
-    color: 'var(--accent-rsvp)',
+    color: 'var(--accent-rsvp, #FB7185)',
     fontSize: '1.2rem',
     fontWeight: 700,
     marginTop: '0.2rem',
@@ -846,8 +846,8 @@ const styles: Record<string, React.CSSProperties> = {
   },
   chipActive: {
     borderRadius: '999px',
-    border: '1px solid var(--accent-rsvp)',
-    background: 'var(--accent-rsvp)',
+    border: '1px solid var(--accent-rsvp, #FB7185)',
+    background: 'var(--accent-rsvp, #FB7185)',
     color: '#111',
     padding: '0.4rem 0.65rem',
     cursor: 'pointer',

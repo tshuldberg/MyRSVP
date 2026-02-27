@@ -7,7 +7,7 @@ import {
 import {
   type DatabaseAdapter,
   runModuleMigrations,
-} from '@mylife/db';
+} from '../../../../../packages/db/src';
 import { RSVP_MODULE } from '../../../../../modules/rsvp/src';
 
 const DatabaseContext = createContext<DatabaseAdapter | null>(null);
